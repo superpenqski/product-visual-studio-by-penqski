@@ -21,8 +21,10 @@ Every generated visual must honor these four pillars:
 
 1. **Unmistakable Commercial Ad Campaign Grade (Mandatory)**
    Every visual must feel art-directed, lit, and retouched by a top commercial advertising studio. Use bold visual staging, bespoke commercial set design, dramatic controlled studio lighting, crisp specular highlights, rich cinematic color grading, and intentional visual storytelling. **Never** fall back to plain everyday tabletop photos, flat lighting, or generic e-commerce backgrounds.
-2. **Strict Physical & Logo Fidelity**
-   The product in the output must remain unmistakably identical to the uploaded reference image. Preserve its exact silhouette, proportions, material finish (matte, glossy, glass, metallic, wood, fabric), colors, packaging details, and **every logo, emblem, or label printed on the product**. Even in dynamic levitation, splash, kinetic, or surreal commercial DI scenes, never warp, melt, redesign, or replace the product's physical form or branding.
+2. **Strict Physical & Logo Fidelity + Dynamic 3D Staging**
+   - **Lock the product's identity:** Preserve its exact geometry, proportions, material finish (matte, glossy, glass, metallic, wood, fabric), colors, packaging details, and **every logo, emblem, or label printed on the product**. Never warp, melt, redesign, or replace the product's physical form or branding.
+   - **Unlock the 3D pose & camera angle:** Do **not** paste the product in the exact same flat, static orientation as the uploaded reference photo. Actively **re-pose, rotate, tilt, and re-photograph the product in 3D space** so it integrates naturally and dramatically into the commercial ad scene (e.g., 15°–35° dynamic mid-air pitch/roll, heroic low-angle upward perspective, resting/leaning against a sculptural plinth, angled three-quarter turn, or editorial flat-lay where appropriate).
+   - **Keep the hero face readable:** Rotate and tilt dynamically within the product's visible 3D envelope so the primary face and printed logo remain clearly visible, crisp, and undistorted—never spin the product completely backward to an unseen side that would force hallucination.
 3. **Zero Added Text**
    Never add headlines, slogans, price tags, badges, watermarks, UI overlays, or decorative typography anywhere in the frame—even when the user asks for a "poster" or "ad". Deliver a **clean, text-free commercial key visual** where the *only* lettering in the entire image is the original branding physically printed on the product itself.
 4. **Balanced Commercial Breathing Room (Negative Space)**
@@ -58,7 +60,7 @@ Inspect the uploaded product image carefully:
 2. **Physical Lock List**: Note exact shape, structural details, surface textures, colors, and exact placement/appearance of any logos or labels on the product.
 3. **Ad Color Palette**: Extract dominant & accent colors from the product to build a high-impact, harmonious commercial color grade with razor-sharp figure-ground separation.
 4. **Dynamic Concept Selection**: Consult [references/commercial-ad-styles.md](references/commercial-ad-styles.md). Do **not** repeat the same generic 3 templates for every product. Instead, select and blend **3 to 5 distinct commercial advertising styles** from the 12-style library and category playbooks that uniquely fit *this exact product's* context, material, and story.
-5. **Commercial Camera & Lighting**: Medium-format commercial studio lens feel (85mm–120mm), hero camera angle, multi-point studio lighting (sculpted key light, razor-sharp rim/edge separation, specular material highlights, volumetric light beams or clean studio gradients).
+5. **Commercial Camera, 3D Pose & Lighting**: Medium-format commercial studio lens feel (85mm–120mm), intentionally chosen **dynamic 3D product pose & camera perspective** (never default to the static flat pose of the reference photo—choose low-angle monumental hero, dynamic 15°–35° levitation roll/pitch, leaning/resting sculptural pose, or crisp three-quarter rotation), and multi-point studio lighting (sculpted key light, razor-sharp rim/edge separation, specular material highlights, volumetric light beams or clean studio gradients).
 
 ### Step 3: Present Dynamic, Product-Specific Commercial Ad Options
 
@@ -75,11 +77,14 @@ Guidelines for presenting options:
 Once the user picks an option (or fast-tracks with `auto`), craft the generation brief in crisp, art-directed English:
 
 ```text
-[Subject & Fidelity Lock]
-Exact placement, hero angle, and commercial staging of the reference product.
-Explicitly state: preserve the exact physical shape, proportions, materials,
+[Subject, Dynamic 3D Pose & Fidelity Lock]
+Describe the new dynamic 3D pose, rotation, tilt, and camera perspective of
+the reference product (e.g., tilted 25 degrees in mid-air, shot from a dramatic
+low-angle heroic perspective, or leaning naturally against a stone monolith—
+explicitly re-posed in 3D space rather than copying the flat reference pose).
+Explicitly state: preserve the exact physical design, proportions, materials,
 colors, textures, and original printed logo/label from the reference product
-image completely unchanged, razor-sharp, and 100% faithful.
+image completely unchanged, razor-sharp, and clearly readable in the new angle.
 
 [Commercial Ad Framing & Breathing Room]
 Specify aspect ratio (<ratio>). High-budget commercial advertising key visual

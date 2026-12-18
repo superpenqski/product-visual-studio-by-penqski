@@ -8,7 +8,18 @@ Global rules across every archetype:
 - **100% Commercial Ad Campaign Grade**—bold art direction, sculpted studio lighting, cinematic color grading, high-end DI retouching.
 - **Zero added text or graphic overlays**—clean text-free campaign key visual only.
 - **Balanced breathing room**—~35%–50% hero product footprint, ~25%–35% calm negative space.
-- **Exact product & logo fidelity**—never distort or alter the product's physical shape, finish, or printed branding.
+- **Exact product & logo fidelity + Dynamic 3D staging**—never copy-paste the flat reference pose; actively rotate, tilt, and re-angle the product in 3D space (low-angle hero, dynamic pitch/roll, leaning/resting pose) while keeping its physical design and printed logo 100% accurate and readable.
+
+---
+
+## Dynamic 3D Pose & Camera Perspective Playbook
+
+Always pick a dynamic 3D pose that fits the chosen commercial archetype instead of keeping the static upright reference angle:
+- **Dynamic Mid-Air Pitch & Roll (15°–35° tilt)**: Ideal for kinetic ads, levitation DI, splashes, and launch posters—gives instant motion energy.
+- **Monumental Low-Angle Hero (looking slightly upward)**: Makes the product feel iconic, architectural, and larger-than-life on monoliths or surreal landscapes.
+- **Sculptural Leaning / Resting Pose**: Product casually reclined or propped at an angle against raw stone, travertine steps, or fluted panels for effortless editorial luxury.
+- **Dynamic Three-Quarter Rotation**: Rotated 20°–35° in 3D depth so lighting grazes across both the front hero face and side materials/textures while keeping the original logo sharp and legible.
+- **Half-Submerged / Emerging Angle**: Partially emerging from rippled water, silk waves, or atmospheric mist for high-concept beauty, fragrance, and beverage ads.
 
 ---
 
