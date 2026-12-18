@@ -13,26 +13,23 @@ Simply upload a product photo—the skill automatically analyzes the product, pr
 
 ---
 
-## Installation & Setup
+## Installation
 
-### Option 1: Gemini Web / App (Recommended via Gemini Gem — One-Time Setup)
+### Quick Install (1-Line CLI — Antigravity, Gemini CLI, Claude Code, Cursor, Codex)
 
-1. Open [Gemini](https://gemini.google.com) → **Gem manager** → **New Gem**.
-2. Name it `Product Visual Studio`.
-3. Copy the contents of [`product-visual-studio-by-penqski/SKILL.md`](https://raw.githubusercontent.com/superpenqski/product-visual-studio-by-penqski/main/product-visual-studio-by-penqski/SKILL.md) and paste it into **Instructions**.
-4. *(Optional, recommended)* Upload [`product-visual-studio-by-penqski/references/thematic-presets.md`](https://raw.githubusercontent.com/superpenqski/product-visual-studio-by-penqski/main/product-visual-studio-by-penqski/references/thematic-presets.md) into the Gem's **Knowledge / Files** section.
-5. Click **Save**.
-
-From then on, simply open the Gem, upload a product photo, and type `poster 4:5` (or `image 1:1`) — pick `1`, `2`, or `3` to generate.
-
-### Option 2: AI Coding Agents & CLI (Antigravity, Gemini CLI, Claude Code, etc.)
-
-Clone this repository and copy the `product-visual-studio-by-penqski` folder into your agent's skills directory (e.g., `~/.agents/skills/`, `~/.gemini/config/skills/`, or `.claude/skills/`):
+Install directly from GitHub with a single command:
 
 ```bash
-git clone https://github.com/superpenqski/product-visual-studio-by-penqski.git
-cp -r product-visual-studio-by-penqski/product-visual-studio-by-penqski ~/.agents/skills/
+npx skills add superpenqski/product-visual-studio-by-penqski -g -y
 ```
+
+### Gemini Web / App (One-Time Gem Setup)
+
+If you use [Gemini](https://gemini.google.com) in the browser (where CLI commands cannot run):
+
+1. Open **Gem manager** → **New Gem** → name it `Product Visual Studio`.
+2. Paste [`SKILL.md`](https://raw.githubusercontent.com/superpenqski/product-visual-studio-by-penqski/main/product-visual-studio-by-penqski/SKILL.md) into **Instructions**.
+3. *(Optional)* Upload [`thematic-presets.md`](https://raw.githubusercontent.com/superpenqski/product-visual-studio-by-penqski/main/product-visual-studio-by-penqski/references/thematic-presets.md) to **Knowledge / Files** and click **Save**.
 
 ## Usage
 
