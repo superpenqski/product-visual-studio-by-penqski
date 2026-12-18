@@ -106,12 +106,12 @@ visible and sharp.
 ```
 
 **Execution:**
-- **If an image generation tool is available** (e.g., Gemini native image generation, `image-generator` / Nano Banana, Imagen, or an active image-gen tool):
+- **If an image generation tool is available** (e.g., Gemini image generation, ChatGPT / GPT Image, `image-generator` / Nano Banana, Imagen, or any active image-gen tool):
   - Pass the user's original product image as the visual reference alongside the crafted brief.
   - Generate the **1 best result** (or 2 cohesive results if the user asked for `both`).
   - Visually inspect the output before replying: verify it genuinely looks like a **high-budget commercial ad**, the product shape & logo stayed intact, zero stray text appeared, and breathing room is balanced. If it looks too plain/generic or has a defect, regenerate once with bolder commercial art direction and tighter constraints.
 - **If no image generation tool is available**:
-  - Deliver the finalized English prompt in a clean code block ready to paste directly into Gemini alongside the product photo.
+  - Deliver the finalized English prompt in a clean code block ready to paste directly into Gemini, ChatGPT, or any AI image generator alongside the product photo.
 
 ### Step 5: Clean Delivery
 

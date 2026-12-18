@@ -2,6 +2,8 @@
 
 Zero-prompt **Commercial Ads & Digital Imaging (DI)** skill for generating studio-grade product visuals and text-free campaign posters.
 
+Compatible with **Gemini**, **ChatGPT**, **Claude**, **Antigravity**, **Cursor**, **Codex**, **Gemini CLI**, and any Agent Skills-compatible AI platform.
+
 Simply upload a product photo—the skill automatically analyzes the product, dynamically curates **3 to 5 tailored commercial advertising concepts** drawn from a 12-style Commercial Ad & DI library matched to your product's exact category and story, and generates a polished commercial key visual as soon as you pick a number.
 
 ## Key Features
@@ -16,7 +18,7 @@ Simply upload a product photo—the skill automatically analyzes the product, dy
 
 ## Installation
 
-### Option 1: Quick Install via CLI (Antigravity, Gemini CLI, Claude Code, Cursor, Codex)
+### Option 1: Quick Install via CLI (Antigravity, Claude Code, Codex, Cursor, Gemini CLI)
 
 Install directly from GitHub with a single command:
 
@@ -24,12 +26,18 @@ Install directly from GitHub with a single command:
 npx skills add superpenqski/product-visual-studio-by-penqski -g -y
 ```
 
-### Option 2: Gemini Upload Skill (Web / App)
+### Option 2: Upload Skill (Gemini, Claude, and Skill-Enabled Web Apps)
 
-`SKILL.md` is placed directly in the **root (first level)** of this repository for instant compatibility with Gemini's **Upload skill** feature:
+`SKILL.md` is placed directly in the **root (first level)** of this repository for instant upload compatibility:
 
 1. Download this repository as a ZIP (or clone it).
-2. In Gemini → **Upload skill**, select the repository folder (containing `SKILL.md` at the first level and `references/`).
+2. In your AI platform's **Upload skill** menu, select the repository folder (containing `SKILL.md` at the first level and `references/`).
+
+### Option 3: ChatGPT (Custom GPT / Projects) & Other AI Platforms
+
+1. Create a new **Custom GPT** or **Project** in ChatGPT (or any AI platform with custom instructions).
+2. Paste the contents of [`SKILL.md`](https://raw.githubusercontent.com/superpenqski/product-visual-studio-by-penqski/main/SKILL.md) into **Instructions**.
+3. *(Optional, recommended)* Upload [`references/commercial-ad-styles.md`](https://raw.githubusercontent.com/superpenqski/product-visual-studio-by-penqski/main/references/commercial-ad-styles.md) into **Knowledge / Files** and enable image generation.
 
 ---
 
