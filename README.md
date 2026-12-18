@@ -26,6 +26,12 @@ Install directly from GitHub with a single command:
 npx skills add superpenqski/product-visual-studio-by-penqski -g -y
 ```
 
+To pull the latest updates anytime:
+
+```bash
+npx skills update -g
+```
+
 ### Option 2: Upload Skill (Gemini, Claude, and Skill-Enabled Web Apps)
 
 `SKILL.md` is placed directly in the **root (first level)** of this repository for instant upload compatibility:
