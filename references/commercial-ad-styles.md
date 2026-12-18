@@ -1,14 +1,13 @@
 # Commercial Advertising & Digital Imaging (DI) Reference Library
 
-Use this library during **Step 2 (Commercial Audit)** and **Step 3 (Dynamic Concept Options)** to dynamically select and blend **3 to 5 bespoke commercial ad concepts** tailored to each product's unique category, material, price tier, and sensory story.
+Use this library during **Step 2 (Commercial Audit)** and **Step 3 (Dynamic Concept Options)** to dynamically select and blend **3 to 5 genuinely diverse commercial ad concepts** tailored to each product's category, price tier (from flagship luxury to everyday SMB/UMKM & affiliate products), and buyer psychology.
 
-Never repeat the same fixed 3 templates across different products—mix and match from the **12 Commercial Ad Archetypes** and **Category Playbooks** below so every product gets fresh, agency-grade art direction.
-
-Global rules across every archetype:
-- **100% Commercial Ad Campaign Grade**—bold art direction, sculpted studio lighting, cinematic color grading, high-end DI retouching.
+Global discipline across every concept:
+- **100% Commercial Ad & Scroll-Stopping Grade**—bold art direction, sculpted lighting, rich color grading, high-end DI retouching.
+- **Anti-Cliché Diversity Rule**—**never** default every product to a generic dark empty studio void + spotlight. Across the 3–5 proposed options, always span distinct visual worlds and lighting moods (bright daylight, bold color-block, warm editorial, tactile material storytelling, surreal elemental, and moody studio only when genuinely right).
 - **Zero added text or graphic overlays**—clean text-free campaign key visual only.
 - **Balanced breathing room**—~35%–50% hero product footprint, ~25%–35% calm negative space.
-- **Exact product & logo fidelity + Dynamic 3D staging**—never copy-paste the flat reference pose; actively rotate, tilt, and re-angle the product in 3D space (low-angle hero, dynamic pitch/roll, leaning/resting pose) while keeping its physical design and printed logo 100% accurate and readable.
+- **Exact product & logo fidelity + Dynamic 3D staging**—never copy-paste the flat reference pose; actively rotate, tilt, and re-angle the product in 3D space while keeping its physical design and printed logo 100% accurate and readable.
 
 ---
 
@@ -25,92 +24,83 @@ Always pick a dynamic 3D pose that fits the chosen commercial archetype instead 
 
 ## Part 1: 12 Commercial Advertising Archetypes
 
-1. **Zero-Gravity Levitation DI**
-   - *Best for*: Audio, tech, footwear, fragrance, sleek bottles, modern lifestyle.
-   - *Signature*: Dynamic 10–20° suspended hero tilt, sculpted volumetric spotlight beam through subtle studio haze, crisp rim lighting separating edges from a deep tonal gradient, soft distant shadow below.
-2. **High-Speed Kinetic & Freeze-Motion Ad**
-   - *Best for*: Beverages, coffee, sports gear, skincare serums, energy products.
-   - *Signature*: Split-second commercial freeze-frame—sculptural liquid splash, mist burst, suspended powder/dust trail, or crisp orbiting raw ingredients (beans, citrus, ice crystals) frozen cleanly away from the product label.
-3. **Architectural Monolith & Chiaroscuro Editorial**
-   - *Best for*: Luxury audio, watches, minimalist tech, skincare, fashion, homeware.
-   - *Signature*: Bespoke carved pedestals (raw-edged basalt, honed travertine, brushed titanium, fluted glass or walnut panels) paired with razor-sharp diagonal chiaroscuro sunlight slashes and gallery-clean negative space.
-4. **Liquid & Caustic Light Refraction DI**
-   - *Best for*: Skincare, perfume, cold drinks, transparent glass packaging, wellness.
-   - *Signature*: Product poised on or hovering over crystal-clear rippled water, luminous caustic light patterns dancing across stone/plaster, translucent prism refractions, ultra-clean high-key specular glow.
-5. **Surreal Scale & Miniature World DI**
-   - *Best for*: Statement campaigns, luxury fragrance, outdoor gear, coffee, fashion, automotive.
-   - *Signature*: Product staged as a monumental hero inside a curated surreal environment—rising from a mirror-like twilight salt flat, perched atop volcanic basalt mist, framed by giant sunlit sandstone arches, or nestled in sculpted velvet dunes.
-6. **Bold Color-Blocked Pop Studio Ad**
-   - *Best for*: Gen-Z beauty, snacks, colorful beverages, stationery, toys, lifestyle gadgets, streetwear.
-   - *Signature*: Punchy monochrome or complementary color-blocked geometric studio set (matte pedestals, arches, spheres) with crisp hard-sun studio shadows, vibrant true-to-life color grading, and crisp graphic energy.
-7. **Tactile Fabric & Silk Motion Campaign**
-   - *Best for*: Fashion, handbags, cosmetics, luxury fragrance, soft-touch tech, bedding.
-   - *Signature*: Sweeping, weightless waves of matte silk, satin, or raw heavyweight linen sculpted in mid-motion around or beneath the product, emphasizing softness, flow, and haute-couture elegance.
-8. **Macro Craftsmanship & Material Hero**
-   - *Best for*: Watches, jewelry, precision electronics, leather goods, premium tools, artisanal coffee gear.
-   - *Signature*: Tight, sculptural 100mm–120mm medium-format framing celebrating micro-textures (brushed steel, stitching, wood grain, frosted glass, knurled dials) with dramatic studio grazing light and shallow creamy bokeh.
-9. **Botanical & Organic Immersion Ad**
-   - *Best for*: Natural skincare, tea, organic food, wellness supplements, eco-friendly home goods.
-   - *Signature*: Refined editorial nature staging—dewy architectural leaves, moss-covered wet slate, delicate suspended flower petals, dappled golden morning sunbeams, airy luxury apothecary mood (never cluttered jungle).
-10. **Atmospheric Weather & Element Drama DI**
+1. **Sunlit Mediterranean / Brutalist Architecture Ad** *(Bright, Warm, High-Impact)*
+   - *Best for*: Audio, fashion, eyewear, skincare, coffee, homeware, modern SMB brands.
+   - *Signature*: Warm sunlit travertine, terracotta, or sculpted sandstone archways with crisp hard-sun diagonal geometric shadows and calm cream or azure-sky negative space.
+2. **High-Speed Kinetic & Freeze-Motion Ad** *(Scroll-Stopping Energy)*
+   - *Best for*: Beverages, coffee, culinary/snacks, sambal/sauces, sports gear, skincare serums, energy products.
+   - *Signature*: Split-second commercial freeze-frame—sculptural liquid splash, crispy snack/ingredient burst, mist spray, or orbiting fresh ingredients (chilis, roasted beans, citrus slices, ice crystals) frozen cleanly away from the product label.
+3. **Bold Color-Blocked Pop Studio Ad** *(High-CTR Social & Affiliate Favorite)*
+   - *Best for*: SMB/UMKM products, snacks, trendy beverages, Gen-Z skincare, phone accessories, stationery, toys, streetwear.
+   - *Signature*: Punchy monochrome or complementary color-blocked geometric studio set (matte pedestals, arches, spheres, stepped blocks) with crisp hard-sun studio shadows, vibrant true-to-life color grading, and generous clean space for optional text overlay.
+4. **Liquid & Caustic Light Refraction DI** *(Fresh, Pure, Luminous)*
+   - *Best for*: Skincare, perfume, cold drinks, honey/herbal wellness, transparent glass packaging.
+   - *Signature*: Product poised on or hovering over crystal-clear rippled water, luminous caustic light patterns dancing across pale stone/plaster, translucent prism refractions, ultra-clean high-key specular glow.
+5. **Tactile Fabric & Silk Motion Campaign** *(Soft, Elevated, Editorial)*
+   - *Best for*: Fashion, modest wear/hijab, handbags, cosmetics, luxury fragrance, soft-touch tech, bedding.
+   - *Signature*: Sweeping, weightless waves of matte silk, satin, or heavyweight linen sculpted in mid-motion around or beneath the product, emphasizing softness, flow, and editorial elegance.
+6. **Surreal Scale & Elemental Landscape DI** *(Thumb-Stopping Pinterest/Behance Ad)*
+   - *Best for*: Flagship campaigns, audio, fragrance, outdoor gear, coffee, footwear, automotive.
+   - *Signature*: Product staged as a monumental hero inside a curated surreal environment—rising from a mirror-like twilight salt flat, perched atop misty volcanic basalt cliffs, framed by sunlit desert dunes, or floating above soft golden clouds.
+7. **Architectural Monolith & Chiaroscuro Editorial** *(Gallery Luxury)*
+   - *Best for*: Luxury audio, watches, minimalist tech, premium skincare, fashion, homeware.
+   - *Signature*: Bespoke carved pedestals (raw-edged basalt, honed travertine, brushed titanium, fluted glass or walnut panels) paired with razor-sharp diagonal chiaroscuro light slashes and gallery-clean negative space.
+8. **Zero-Gravity Material Storytelling DI** *(Dynamic Craftsmanship)*
+   - *Best for*: Audio, tech, footwear, skincare, artisanal coffee/food, modern lifestyle.
+   - *Signature*: Dynamic 15°–30° suspended hero tilt framed by tangible floating material cues from the product's own world (e.g., floating walnut wood louvers, brushed aluminum rings, translucent glass shards, or botanical petals)—always set in a rich tonal or sunlit architectural environment rather than a plain black void.
+9. **Macro Craftsmanship & Texture Hero** *(High-Trust Detail Shot)*
+   - *Best for*: Watches, jewelry, precision electronics, leather/suede goods, artisanal food/sambal/coffee, tools.
+   - *Signature*: Tight 100mm–120mm medium-format framing celebrating authentic micro-textures (brushed steel, stitching, wood grain, glistening sauce/honey, knurled dials) with directional grazing light and creamy studio bokeh.
+10. **Botanical & Organic Immersion Ad** *(Fresh, Trustworthy, Natural)*
+    - *Best for*: Natural skincare, herbal/jamu/honey, tea, organic snacks, wellness supplements, eco home goods.
+    - *Signature*: Refined editorial nature staging—dewy architectural leaves, warm sun-dappled stone, delicate suspended herbs or petals, airy luxury apothecary mood (never cluttered jungle).
+11. **Atmospheric Weather & Element Drama DI** *(Rugged Power)*
     - *Best for*: Outdoor/sportswear, rugged tools, automotive, performance sneakers, waterproof tech.
-    - *Signature*: Controlled cinematic weather elements—fine backlit rain droplets, swirling dry-ice mist, wet reflective asphalt or dark slate, moody dramatic backlight with razor-sharp edge separation.
-11. **Neon & Cyber-Precision Tech Launch**
-    - *Best for*: Gaming gear, futuristic gadgets, audio, EV/tech accessories, energy drinks.
-    - *Signature*: Sleek obsidian/anodized reflective surfaces, razor-thin controlled accent light bars (matched strictly to the product's own accent color—never garish rainbow), crisp glass reflections, high-contrast launch-keynote energy.
-12. **Sunlit Mediterranean / Brutalist Atrium Ad**
-    - *Best for*: Resort fashion, sunglasses, fragrances, homeware, ceramics, artisanal beverages.
-    - *Signature*: Warm sunlit plaster walls, travertine steps, crisp architectural archway shadows, azure or warm terracotta sky negative space, calm luxury editorial warmth.
+    - *Signature*: Controlled cinematic weather elements—fine backlit rain droplets, swirling mist, wet reflective asphalt or dark basalt, dramatic rim backlighting with razor-sharp edge separation.
+12. **Clean Marketplace Flagship Upgrade** *(High-Converting E-Commerce Hero)*
+    - *Best for*: SMB/UMKM catalog heroes, Shopee/Tokopedia/Amazon main visuals, affiliate product showcases.
+    - *Signature*: Bright, crisp, ultra-trustworthy commercial studio podium set (warm ivory, pale stone, soft pastel or tonal wood) with flawless softbox lighting, subtle architectural shadow play, and 1–2 restrained context props that instantly elevate everyday products to flagship brand perception.
 
 ---
 
-## Part 2: Category Visual Hooks (Mix with Archetypes Above)
+## Part 2: Category Visual Hooks (Flagship + SMB/UMKM & Affiliate)
 
-### Tech, Audio & Gaming
-- *Sensory hooks*: Acoustic soundwave ripples, brushed metal & walnut contrast, precision light grids, obsidian mirror reflections, volumetric launch-keynote spotlight.
-- *Best archetype mixes*: `#1 Levitation`, `#3 Architectural Monolith`, `#8 Macro Craftsmanship`, `#11 Cyber-Precision`, `#5 Surreal Mirror Horizon`.
+### Tech, Audio & Phone Accessories
+- *Visual worlds*: Sunlit brutalist concrete/walnut atrium, floating acoustic louvers/anodized metal rings on warm cream or sage studio, bold color-block geometric desk set, obsidian mirror horizon, macro metal/suede craftsmanship.
+- *Avoid*: Defaulting every single tech shot to a dark black void with glowing circles.
 
-### Skincare, Beauty & Fragrance
-- *Sensory hooks*: Crystal water ripples, sunlight caustics, frosted fluted glass, silk ribbons, raw travertine, translucent botanical mist, creamy swatch curves.
-- *Best archetype mixes*: `#4 Liquid & Caustics`, `#3 Architectural Monolith`, `#7 Tactile Silk Motion`, `#9 Botanical Immersion`, `#5 Surreal Salt Flat`.
+### Skincare, Cosmetics & Local Beauty (BPOM / UMKM / Flagship)
+- *Visual worlds*: Sunlit travertine & water caustics, vibrant pastel color-block studio pedestals, sweeping silk waves, dewy botanical stone vanity, frosted fluted-glass morning light.
 
-### Food, Coffee & Beverages
-- *Sensory hooks*: Frozen espresso/crema ribbons, sparkling ice-cold condensation droplets, backlit translucent liquid glow, suspended roasted beans/citrus/mint, bold terracotta or monochrome color blocks.
-- *Best archetype mixes*: `#2 High-Speed Kinetic`, `#6 Bold Color-Block`, `#4 Liquid & Caustics`, `#5 Surreal Cocoa/Dune World`, `#12 Sunlit Atrium`.
+### Culinary, Snacks, Sambal, Coffee & Beverages (F&B & UMKM)
+- *Visual worlds*: High-speed appetizing splash/crumble freeze-motion, sunlit terracotta/warm ceramic table with crisp morning shadows, bold punchy color-block pop studio (matching packaging flavor), fresh raw ingredient storytelling (red chilies, garlic, roasted beans, lime, ice cubes, honey drizzle) kept cleanly away from the label.
 
-### Fashion, Footwear, Bags & Eyewear
-- *Sensory hooks*: Sweeping silk waves, sculptural concrete/sandstone arches, kinetic wind/dust motion, twilight mirror horizon, crisp runway chiaroscuro shadows.
-- *Best archetype mixes*: `#7 Tactile Fabric Motion`, `#3 Architectural Monolith`, `#5 Surreal Scale`, `#2 Kinetic Motion`, `#12 Sunlit Atrium`.
+### Fashion, Modest Wear, Bags, Footwear & Eyewear
+- *Visual worlds*: Sunlit Mediterranean plaster/sandstone arches, sweeping matte silk waves, brutalist concrete courtyard with long golden shadows, kinetic wind/dust motion, mirror-like twilight salt flat.
 
-### Jewelry, Watches & Luxury Accessories
-- *Sensory hooks*: Razor-sharp specular reflections on polished metal/sapphire, dark obsidian velvet/basalt contrast, dramatic grazing light, water-surface mirror symmetry.
-- *Best archetype mixes*: `#8 Macro Craftsmanship`, `#3 Architectural Monolith`, `#4 Liquid & Caustics`, `#1 Levitation`, `#5 Surreal Horizon`.
+### Home, Living, Kitchenware & Appliances
+- *Visual worlds*: Sunlit Japandi travertine/oak atrium, bright clean marketplace flagship podium, crisp architectural window-shadow wall, delicate drifting steam ribbons.
 
-### Home, Living & Kitchenware
-- *Sensory hooks*: Warm sunlit travertine atrium, delicate drifting steam ribbons, stacked raw oak & stoneware plinths, architectural window-frame shadow geometry.
-- *Best archetype mixes*: `#12 Sunlit Atrium`, `#3 Architectural Monolith`, `#8 Macro Craftsmanship`, `#1 Levitation`, `#9 Botanical Immersion`.
+### Health, Herbal, Honey & Wellness Supplements
+- *Visual worlds*: Bright high-key morning light with crystal water glass refraction, warm golden sunlit stone with honey/botanical accents, clean alabaster pedestal with airy eucalyptus/citrus cues.
 
-### Sports, Fitness & Outdoor Gear
-- *Sensory hooks*: Kinetic energy trails, wet dark asphalt reflections, mist-covered rugged basalt rock, dramatic high-contrast stadium/rim backlighting.
-- *Best archetype mixes*: `#2 High-Speed Kinetic`, `#10 Weather & Element Drama`, `#1 Levitation`, `#5 Surreal Rugged Landscape`.
-
-### Health, Supplements & Wellness
-- *Sensory hooks*: Pure high-key morning light, crystal water glass refraction, suspended clean botanical/citrus cues, alabaster stone pedestals, serene cloud-soft negative space.
-- *Best archetype mixes*: `#4 Liquid & Caustics`, `#9 Botanical Immersion`, `#1 Levitation`, `#3 Architectural Monolith`.
-
-### Toys, Stationery & Lifestyle Gifts
-- *Sensory hooks*: Playful gravity-defying geometric spheres/arches, punchy pastel or vibrant color-blocking, whimsical oversized architectural playground sets, crisp joyful studio lighting.
-- *Best archetype mixes*: `#6 Bold Color-Block`, `#1 Levitation`, `#5 Surreal Pastel Playground`, `#2 Kinetic Motion`.
+### Toys, Stationery, Gifts & Everyday Affiliate Finds
+- *Visual worlds*: Punchy pastel or bold color-blocked geometric studio set, gravity-defying playful spheres/arches, bright clean studio showcase with crisp cheerful shadows.
 
 ### Automotive, Hardware & Tools
-- *Sensory hooks*: Rugged wet basalt or brushed steel, dark volumetric industrial mist, subtle warm tungsten rim light, dramatic low-key chiaroscuro highlighting precision grip and metal.
-- *Best archetype mixes*: `#10 Weather & Element Drama`, `#8 Macro Craftsmanship`, `#3 Architectural Monolith`, `#1 Levitation`.
+- *Visual worlds*: Wet volcanic basalt with dramatic mist, brushed steel & raw concrete monolith, macro precision grip & metal grazing light, crisp industrial daylight studio.
 
 ---
 
-## Part 3: Optional Campaign / Seasonal Modifiers (Only When Requested)
+## Part 3: Platform Safe-Zone & Optional Campaign Modifiers
 
-- **Ramadan / Eid**: Sculptural archway light projection, warm lantern-gold volumetric rim glow, refined sand & deep emerald/bronze commercial ad palette—modern, airy, zero cliché clutter.
-- **Summer / Tropical**: Crisp turquoise water caustics, sunlit travertine, bold palm-frond architectural shadows, refreshing mist.
-- **Holiday / Year-End**: Deep velvet/pine editorial set, distant warm golden bokeh orbs, brushed-gold reflective commercial accents.
-- **Luxury Dark / Flagship**: Obsidian matte monolith staging, dramatic volumetric spotlight beam, razor-sharp metallic rim light, generous dark breathing space.
+### Platform Framing Adjustments
+- **Marketplace (`1:1`)**: Centered or balanced three-quarter hero (~45–50% footprint), ultra-clean figure-ground separation, bright trustworthy lighting so the product pops even as a tiny mobile search thumbnail.
+- **IG Feed / Poster (`4:5`)**: Hero anchored slightly below center (~40–45% footprint), generous serene upper ~30% breathing zone.
+- **TikTok / Reels / Affiliate (`9:16`)**: Hero positioned cleanly in the middle vertical band (~35–42% footprint), keeping the **top ~22%** and **bottom ~20%** calm and uncluttered so TikTok/Reels icons, captions, and yellow-basket overlays never collide with the product.
+
+### Optional Seasonal / Campaign Modifiers (Only When Requested)
+- **Ramadan / Eid**: Sculptural archway light projection, warm lantern-gold rim glow, refined sand & deep emerald/terracotta commercial palette—modern and airy, zero cliché clutter.
+- **Twin-Date / Payday Promo (e.g., 11.11, 12.12, Gajian)**: Extra punchy, energetic color-blocked studio set with crisp dynamic lighting and generous clean negative space for the seller to overlay promo stickers later (still **zero text** in the generated image).
+- **Summer / Tropical**: Crisp turquoise water caustics, sunlit travertine, bold palm-frond architectural shadow geometry.
+- **Holiday / Year-End**: Deep velvet/pine editorial set, distant warm golden bokeh orbs, brushed-gold reflective accents.

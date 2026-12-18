@@ -1,18 +1,18 @@
 # product-visual-studio-by-penqski
 
-Zero-prompt **Commercial Ads & Digital Imaging (DI)** skill for generating studio-grade product visuals and text-free campaign posters.
+Zero-prompt **Commercial Ads & Digital Imaging (DI)** skill for **brands, SMB/UMKM sellers, e-commerce catalogs, and affiliate creators**.
 
 Compatible with **Gemini**, **ChatGPT**, **Claude**, **Antigravity**, **Cursor**, **Codex**, **Gemini CLI**, and any Agent Skills-compatible AI platform.
 
-Simply upload a product photo—the skill automatically analyzes the product, dynamically curates **3 to 5 tailored commercial advertising concepts** drawn from a 12-style Commercial Ad & DI library matched to your product's exact category and story, and generates a polished commercial key visual as soon as you pick a number.
+Simply upload any product photo—even a **raw smartphone snapshot**—and the skill automatically cleans up the staging, dynamically curates **3 to 5 visually distinct commercial ad concepts** (across bright sunlit architecture, bold color-block pop sets, kinetic ingredient/liquid motion, sculptural editorials, and surreal DI worlds), re-poses the product dynamically in 3D space, and generates a polished, text-free commercial key visual as soon as you pick a number.
 
 ## Key Features
 
-- **Commercial Ad Campaign Grade** — Every output is art-directed to look like a real commercial ad campaign (Digital Imaging, kinetic freeze-motion, sculptural architectural sets, caustic light refraction, surreal scale, dramatic studio lighting)—never a plain catalog cutout or casual tabletop snapshot.
-- **Context-Adaptive Concepts (12+ Ad Archetypes)** — Never locked to the same 3 repetitive templates; dynamically selects and blends concepts matched specifically to your product's category, material, and audience.
-- **100% Product & Logo Fidelity** — Preserves the exact physical silhouette, proportions, materials, colors, and original printed logo/label on the product without distortion.
-- **Zero Added Text** — Pure, text-free commercial visuals with no added headlines, taglines, badges, or watermarks.
-- **Balanced Breathing Room** — Disciplined negative space and framing so the composition feels airy, balanced, and ready for campaign use.
+- **Commercial Ad & Scroll-Stopping Grade** — Turns everyday SMB/UMKM, affiliate, and flagship products into agency-grade commercial ads—never plain cutouts or messy tabletop snapshots.
+- **Raw Smartphone Photo Rescue** — Cleanly isolates products from casual phone photos and re-lights them naturally into bespoke commercial environments.
+- **Rich Visual World Diversity (12+ Ad Archetypes)** — Never stuck on generic dark studio voids; every product gets 3 to 5 genuinely different worlds, lighting moods, and color palettes tailored to its category and buyer psychology.
+- **Dynamic 3D Staging + 100% Product & Logo Fidelity** — Actively rotates, tilts, and re-angles the product in 3D space while preserving its exact physical design, materials, colors, and original printed logo/label.
+- **Zero Added Text & Balanced Breathing Room** — Pure, text-free commercial visuals with disciplined negative space—including platform-aware safe zones for **Marketplace (`1:1`)**, **Instagram/Poster (`4:5`)**, and **TikTok/Reels/Affiliate (`9:16`)**.
 
 ---
 
@@ -49,18 +49,18 @@ npx skills update -g
 
 ## Usage
 
-Attach a product photo—no detailed prompt required:
+Attach any product photo—no detailed prompt required:
 
-- **Generate a campaign poster (default 4:5 ratio):**
+- **Marketplace hero image (auto `1:1`):**
+  > `[upload product photo]` create a marketplace product visual using `product-visual-studio-by-penqski`
+
+- **TikTok / Reels / Affiliate vertical visual (auto `9:16` with UI-safe space):**
+  > `[upload product photo]` create an affiliate visual for TikTok using `product-visual-studio-by-penqski`
+
+- **Campaign poster (default `4:5`):**
   > `[upload product photo]` create a poster using `product-visual-studio-by-penqski` in 4:5 ratio
 
-- **Generate a product ad visual with a specific ratio:**
-  > `[upload product photo]` generate a product image using `product-visual-studio-by-penqski` in 1:1 ratio
-
-- **Generate both poster and image:**
-  > `[upload product photo]` create both a poster and a product image using `product-visual-studio-by-penqski` in 9:16 ratio
-
-The skill will present **3 to 5 tailored commercial ad concepts** for your product—reply with a number to generate (or include `auto` upfront to generate immediately).
+The skill will present **3 to 5 visually distinct commercial ad concepts** for your product—reply with a number to generate (or include `auto` upfront to generate immediately).
 
 ---
 
