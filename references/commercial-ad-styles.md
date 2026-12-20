@@ -1,6 +1,10 @@
-# Commercial Advertising & Digital Imaging (DI) Reference Library
+# Commercial Advertising & Digital Imaging (DI) Reference Library (v1.1)
 
 Use this library during **Step 2 (Commercial Audit)** and **Step 3 (Dynamic Concept Options)** to dynamically select and blend **3 to 5 genuinely diverse commercial ad concepts** tailored to each product's category, price tier (from flagship luxury to everyday SMB/UMKM & affiliate products), and buyer psychology.
+
+**Dedicated Category Deep-Dive Playbooks (v1.1):**
+- For **Skincare, Cosmetics, Makeup, Body Care & Fragrance** → also consult [cosmetics-beauty-styles.md](cosmetics-beauty-styles.md).
+- For **Food, Plated Dishes, Café Drinks, Snacks & Packaged F&B** → also consult [food-beverage-styles.md](food-beverage-styles.md).
 
 Global discipline across every concept:
 - **100% Commercial Ad & Scroll-Stopping Grade**—bold art direction, sculpted lighting, rich color grading, high-end DI retouching.
@@ -19,10 +23,13 @@ Always pick a dynamic 3D pose that fits the chosen commercial archetype instead 
 - **Sculptural Leaning / Resting Pose**: Product casually reclined or propped at an angle against raw stone, travertine steps, or fluted panels for effortless editorial luxury.
 - **Dynamic Three-Quarter Rotation**: Rotated 20°–35° in 3D depth so lighting grazes across both the front hero face and side materials/textures while keeping the original logo sharp and legible.
 - **Half-Submerged / Emerging Angle**: Partially emerging from rippled water, silk waves, or atmospheric mist for high-concept beauty, fragrance, and beverage ads.
+- **Ingredient-Nestled / Backlit Halo Symmetry**: Product angled naturally inside a lush bed of fresh hero ingredients, or centered cleanly in front of a single glowing backlit translucent ingredient halo (citrus slice, petal, botanical disc) on a soft reflective surface.
+- **Editorial POV / Lifestyle Portal Framing**: Upward low-angle first-person perspective looking out from inside a chic suede tote bag, vanity pouch, or sunlit frame, with a graceful manicured hand holding the product against crisp blue sky or sunlit architecture.
+- **Crisp 90° Architectural Flat-Lay**: Intentional top-down commercial perspective with angled directional daylight shadows and 30%+ uncluttered tabletop breathing room—ideal for plated food, pastry boxes, snack assortments, and beauty flat-lays.
 
 ---
 
-## Part 1: 12 Commercial Advertising Archetypes
+## Part 1: 13 Commercial Advertising Archetypes
 
 1. **Sunlit Mediterranean / Brutalist Architecture Ad** *(Bright, Warm, High-Impact)*
    - *Best for*: Audio, fashion, eyewear, skincare, coffee, homeware, modern SMB brands.
@@ -60,6 +67,10 @@ Always pick a dynamic 3D pose that fits the chosen commercial archetype instead 
 12. **Clean Marketplace Flagship Upgrade** *(High-Converting E-Commerce Hero)*
     - *Best for*: SMB/UMKM catalog heroes, Shopee/Tokopedia/Amazon main visuals, affiliate product showcases.
     - *Signature*: Bright, crisp, ultra-trustworthy commercial studio podium set (warm ivory, pale stone, soft pastel or tonal wood) with flawless softbox lighting, subtle architectural shadow play, and 1–2 restrained context props that instantly elevate everyday products to flagship brand perception.
+13. **High-Key Pure White Commercial Studio Packshot** *(Flagship Catalog & Clean-White Hero — v1.1)*
+    - *Best for*: Marketplace main thumbnails (Shopee, Tokopedia, Amazon), brand website PDPs, cosmetics/F&B/gadget catalogs, and clean master assets ready for Canva/design overlays.
+    - *Signature*: Seamless pure-white (`#FFFFFF` / gallery-white) studio sweep—**never** a flat lifeless remove-bg cutout. Uses flagship multi-point commercial studio lighting (Apple/Sephora/Aesop packshot grade), crisp sculpted specular highlights across glass, metallic caps, and textures, ultra-clean edge separation, realistic soft grounded contact shadow (or whisper-soft glossy reflection), and an intentional slight 3D hero turn (10°–20°) that makes even a raw smartphone photo look like an expensive studio shoot.
+    - *When to offer*: Automatically include as **1 of the 4–5 Turn 1 options** when the user asks for marketplace, e-commerce, or catalog visuals—or generate immediately when the user explicitly requests "background putih", "clean white", "white studio", or "packshot".
 
 ---
 
@@ -69,11 +80,13 @@ Always pick a dynamic 3D pose that fits the chosen commercial archetype instead 
 - *Visual worlds*: Sunlit brutalist concrete/walnut atrium, floating acoustic louvers/anodized metal rings on warm cream or sage studio, bold color-block geometric desk set, obsidian mirror horizon, macro metal/suede craftsmanship.
 - *Avoid*: Defaulting every single tech shot to a dark black void with glowing circles.
 
-### Skincare, Cosmetics & Local Beauty (BPOM / UMKM / Flagship)
-- *Visual worlds*: Sunlit travertine & water caustics, vibrant pastel color-block studio pedestals, sweeping silk waves, dewy botanical stone vanity, frosted fluted-glass morning light.
+### Skincare, Cosmetics, Makeup & Fragrance (Flagship / Local Beauty / BPOM / UMKM)
+- *Dedicated Playbook*: See [cosmetics-beauty-styles.md](cosmetics-beauty-styles.md) for 9 signature luxury beauty & editorial DI archetypes.
+- *Visual worlds*: Backlit translucent ingredient halo (glowing citrus/petal disc + mirror reflection), floating essence bubbles & high-key hydration DI, sculptural organic driftwood/botanical levitation, architectural monochrome botanical composition with razor-sharp diagonal shadow, sun-drenched fresh ingredient bed immersion, viral POV "inside-the-bag" lifestyle portal shot, sculptural cream swatch/texture ribbon, frosted fluted-glass morning vanity refraction, and chrome/velvet color-cosmetics editorial.
 
-### Culinary, Snacks, Sambal, Coffee & Beverages (F&B & UMKM)
-- *Visual worlds*: High-speed appetizing splash/crumble freeze-motion, sunlit terracotta/warm ceramic table with crisp morning shadows, bold punchy color-block pop studio (matching packaging flavor), fresh raw ingredient storytelling (red chilies, garlic, roasted beans, lime, ice cubes, honey drizzle) kept cleanly away from the label.
+### Food, Plated Culinary, Snacks, Sambal, Coffee & Beverages (F&B / Café / UMKM)
+- *Dedicated Playbook*: See [food-beverage-styles.md](food-beverage-styles.md) for 8 signature craveable food & beverage commercial archetypes.
+- *Visual worlds*: Appetizing macro glaze/drizzle & backlit rising steam, high-speed liquid splash or crispy flavor burst, gravity-defying exploded ingredient layering DI, sunlit editorial café & artisan ceramic tabletop with window shadows, moody fine-dining chiaroscuro on dark slate, bold flavor-matched color-block pop studio, crisp 90° overhead flat-lay, and sun-drenched fresh ingredient immersion.
 
 ### Fashion, Modest Wear, Bags, Footwear & Eyewear
 - *Visual worlds*: Sunlit Mediterranean plaster/sandstone arches, sweeping matte silk waves, brutalist concrete courtyard with long golden shadows, kinetic wind/dust motion, mirror-like twilight salt flat.
